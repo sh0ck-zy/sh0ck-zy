@@ -1,6 +1,5 @@
 - 👋 Hi, I’m João 
-- 🤖 AI consultant
-- 🔴🟠 software developer
+- 🤖 🔴🟠 AI/software engineer
 - 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pereira-7643a127b/)
 
 
