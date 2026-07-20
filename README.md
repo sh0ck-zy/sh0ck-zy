@@ -1,6 +1,5 @@
-- 👋 Hi, I’m João 
-- 🤖 🔴🟠 AI/software engineer
-- 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pereira-7643a127b/)
+- 🤝 Building Domain Intelligence for Research, Sports and Telco.
+- 💼 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pereira-7643a127b/)
 
 
 <!---
