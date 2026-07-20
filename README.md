@@ -1,4 +1,4 @@
-- 🤝 Building Domain Intelligence for Research 🔎, Sports ⚽ and Telecommunications 📡.
+- 🧠 Building Domain Intelligence for Research 🔎, Sports ⚽ & Telecommunications 📡.
 - 💼 [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-pereira-7643a127b/)
 
 
